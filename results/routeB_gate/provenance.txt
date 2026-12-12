@@ -1,0 +1,11 @@
+date_utc 2026-12-01T10:22:51+00:00
+seed 20261203
+null_B 10000
+python 3.13.18 numpy 2.5.3 pandas 3.0.5 scipy 1.18.1
+source https://cellpainting-gallery.s3.amazonaws.com/cpg0021-periscope/broad/workspace/profiles/ (A549 CP186, HeLa DMEM)
+files: name bytes sha256
+A549_guide.csv.gz 414276083 347d3940ba4ffe353ad6bb10db8a0270963ce2cd8f9108814dd9f5dff06e4e43
+A549_gene.csv.gz 130560766 0367a5aba8e2e8970cbd61b88dc65e2f8ccf6fb0136462da0f5a3d9a8815e302
+HeLa_DMEM_guide.csv.gz 437621909 15ac66dafb4114efb09f718f5ce30d2f508756811661154bf73b999feda25e42
+HeLa_DMEM_gene.csv.gz 133389765 f6763f69064405bb1029a9be54065ae88bf0eed586bfe1a1529c17efdb9b7de3
+cmd python3 -I routeB_gate.py periscope_data /mnt/project-files/Ageing Research Project/JUMP_Senescence_Morphology/results/routeB_gate

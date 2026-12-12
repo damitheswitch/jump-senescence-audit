@@ -1,0 +1,13 @@
+Main analysis provenance
+profiles sha256: b46fe912de28128d13c7ab2b2ff68cc0c80fd1b41941a7e7520e51c0ac8f965c (verified equal to the expected value)
+frozen axis sha256: d1b153ef27217b78e85cae501cb3d171463bc0e2d8ea7fbd45bd1ef1862730b0 (verified; primary axis not refit; coefficient file features equal the 614 profile features in order)
+rows in profile file: 946431; features: 614; NaN feature values replaced by 0: 0; cell count merge match fraction: 1.000000
+S1 training set reproduced from the gate selection: 122 positive wells, 1130 plate-matched DMSO wells (equals frozen axis meta); S1 chosen C = 0.1; inner CV AUC by C = {0.001: 0.9437114528321425, 0.01: 0.960122864243554, 0.1: 0.9610277001139071, 1.0: 0.9606016878947914}
+S1 dropped features: ['Cells_Children_Cytoplasm_Count', 'Cells_Parent_CellsIncludingEdges', 'Nuclei_Children_Cytoplasm_Count', 'Nuclei_Parent_NucleiIncludingEdges']
+S2 features: Cytoplasm_AreaShape_Perimeter and Cells_Intensity_MedianIntensity_DNA; written to s2_features.json before any gene scoring
+frozen primary axis in-sample AUC on its own training wells (sanity check only, no refit): 1.0000
+seeds: axis/negatives 20261201; bootstrap 20261201; replication splits 20261201..20261220
+reagents: ORF 15126 (genes 12597); CRISPR 7974 (genes 7974); compounds with >=3 wells 115193
+CellAge Build 3 genes in ORF gene set: Induces 267, Inhibits 332; in CRISPR gene set: Induces 267, Inhibits 346
+python 3.13.18 numpy 2.5.3 pandas 3.0.5 pyarrow 26.0.1 scikit-learn 1.9.1 scipy 1.18.1
+date: 2026-12-01T09:25:16; run time seconds: 36

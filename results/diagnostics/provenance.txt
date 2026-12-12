@@ -1,0 +1,3 @@
+EXPLORATORY, post-unblinding
+WELLPOS=True CLIP=10.0 SEED=20261202 wells=85258 ORF reagents=15126 negcon pseudo-reagent groups=736
+profiles: /tmp/claude-0/-home-user/569e1dae-bb02-5021-ae58-4f2b974d9a3d/scratchpad/jump_profiles/all_v1.0b_featselect.parquet

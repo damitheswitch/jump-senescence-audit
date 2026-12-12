@@ -1,0 +1,33 @@
+{
+ "h1": {
+  "primary": {
+   "n_genes_in_top5": 0,
+   "genes": [],
+   "H1_pass": false,
+   "F1": true
+  },
+  "S1": {
+   "n_genes_in_top5": 0,
+   "genes": [],
+   "H1_pass": false,
+   "F1": true
+  },
+  "S2": {
+   "n_genes_in_top5": 2,
+   "genes": [
+    "CDKN1A",
+    "CDKN1B"
+   ],
+   "H1_pass": false,
+   "F1": true
+  },
+  "count_only": {
+   "n_genes_in_top5": 1,
+   "genes": [
+    "CDKN1A"
+   ],
+   "H1_pass": false,
+   "F1": true
+  }
+ }
+}

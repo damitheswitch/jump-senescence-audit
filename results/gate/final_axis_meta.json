@@ -1,0 +1,30 @@
+{
+ "C": 0.1,
+ "inner_cv_auc_by_C": {
+  "0.001": 0.9482705291498397,
+  "0.01": 0.9620442684063374,
+  "0.1": 0.9627077249663456,
+  "1.0": 0.9624886092989542
+ },
+ "intercept_standardised": -4.3540143966674805,
+ "intercept_raw_units": 0.010589597244110571,
+ "n_train_pos": 122,
+ "n_train_neg": 1130,
+ "seed": 20261201,
+ "positives": [
+  "JCP2022_094347",
+  "JCP2022_063287",
+  "JCP2022_028998",
+  "JCP2022_023138",
+  "JCP2022_067004",
+  "JCP2022_073374",
+  "JCP2022_019140",
+  "JCP2022_095995",
+  "JCP2022_001418",
+  "JCP2022_092591",
+  "JCP2022_078507",
+  "JCP2022_005677",
+  "JCP2022_087049"
+ ],
+ "score_definition": "decision_function = sum(coef_raw_units*x)+intercept_raw_units, then per plate (raw - median(neg ctrl))/(1.4826*MAD(neg ctrl))"
+}

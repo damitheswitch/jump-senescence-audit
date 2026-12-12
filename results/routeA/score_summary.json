@@ -1,0 +1,23 @@
+{
+ "ORF_n_active_genes": 667,
+ "ORF_n_excluded_active": 29,
+ "crispr_active_change": {
+  "frozen_with_wellpos": 349,
+  "plate_centred_only": 239,
+  "in_both": 145
+ },
+ "CRISPR_n_active_genes": 239,
+ "CRISPR_n_excluded_active": 16,
+ "HA2": {
+  "n_cdk": 34,
+  "n_pool": 4127,
+  "n_matched": 340,
+  "auc": 0.5141003460207613,
+  "ci": [
+   0.39937067474048443,
+   0.6257828719723183
+  ],
+  "pairwise_auc": 0.4852941176470588,
+  "n_cdk_in_hub_total": 37
+ }
+}

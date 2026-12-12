@@ -1,0 +1,12 @@
+file: all_v1.0b_featselect.parquet (ALL/v1.0b profiles_wellpos_cc_var_mad_outlier_featselect.parquet)
+path: /tmp/claude-0/-home-user/569e1dae-bb02-5021-ae58-4f2b974d9a3d/scratchpad/jump_profiles/all_v1.0b_featselect.parquet
+bytes: 2712990659
+sha256: b46fe912de28128d13c7ab2b2ff68cc0c80fd1b41941a7e7520e51c0ac8f965c
+rows in file: 946431  features: 614  (feature list equals ALL_v1.0b_featselect_614_features.txt: True)
+rows loaded: 823613 (compound/TARGET2 plate wells 807127; ORF-plate control+poscon wells 4500; CRISPR-plate control+poscon wells 11986)
+NaN feature values replaced by 0: 0
+cell count merge match fraction: 1.000000
+seed: 20261201
+python: 3.13.18  numpy 2.5.3  pandas 3.0.5  pyarrow 26.0.1  scikit-learn 1.9.1  scipy 1.18.1
+date: 2026-12-01T09:17:22
+run time seconds: 74

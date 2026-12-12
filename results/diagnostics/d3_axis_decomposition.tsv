@@ -1,0 +1,17 @@
+# EXPLORATORY, post-unblinding (read with comment='#')
+quantity	value	note
+[reagent level] Spearman(axis score w.consensus, projection on apoptosis direction)	0.31388250754229374	15,126 ORF reagents
+[reagent level] Spearman(axis score, projection on low-count direction)	0.3005625891236248	
+[reagent level] Spearman(axis score, -count z from cell counts)	0.14949428101529516	
+[reagent level] rank R^2 of axis score on apoptosis + count projections	0.11437120529832279	rank-transformed OLS
+[reagent level] rank R^2 of axis score on count projection alone	0.09033786998069693	rank-transformed OLS
+cos(axis, apoptosis-ORF consensus)	0.11249925122833566	axis direction w = coef_raw * median plate MAD (ORF plates), z units
+cos^2 (fraction of |w|^2 along apoptosis direction)	0.012656081526936184	
+cos(axis, low-cell-count direction)	0.08078331171251066	direction = per-feature slope of z on -count z over all ORF trt wells
+cos^2 (fraction of |w|^2 along count direction)	0.006525943451240661	
+R^2 of w on span{apoptosis, count}	0.013122074882930712	fraction of |w|^2 in the 2-D span
+cos(apoptosis-ORF, low-count direction)	0.5589702718179217	
+cos(axis, apoptosis component orthogonal to count)	0.08121657116432644	
+null: mean cos(axis, activity-matched random ORFs)	0.0217816423449657	n=600 reagents matched to the 4 apoptosis ORFs
+null: 95th percentile	0.09929851807378648	
+percentile of apoptosis-ORF cos among all ORF reagents' cos(axis, .)	97.84477059367975	apoptosis consensus is a mean of 4 genes, so it exceeds single-ORF values by construction of averaging

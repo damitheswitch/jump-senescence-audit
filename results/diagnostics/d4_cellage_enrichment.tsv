@@ -1,0 +1,6 @@
+# EXPLORATORY, post-unblinding (read with comment='#')
+background	effect	top_n	top_hit	top_frac	bg_n	bg_hit	bg_frac	odds_ratio	p_greater
+all other ORF genes	Induces	50	3	0.06	12545	262	0.020884814667198087	2.9924476205944455	0.0877752867992771
+all other ORF genes	Inhibits	50	0	0.0	12545	332	0.0264647269828617	0.0	1.0
+active genes only (any reagent p<=0.01)	Induces	50	3	0.06	626	26	0.04153354632587859	1.4729950900163666	0.3643071106332336
+active genes only (any reagent p<=0.01)	Inhibits	50	0	0.0	626	29	0.0463258785942492	0.0	1.0

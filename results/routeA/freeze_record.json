@@ -1,0 +1,29 @@
+{
+ "created": "2026-12-01 10:07:27",
+ "prereg": "06_Preregistration_RouteA.md",
+ "profile_sha256": "b46fe912de28128d13c7ab2b2ff68cc0c80fd1b41941a7e7520e51c0ac8f965c",
+ "sha256": {
+  "exclusion_list.txt": "37b8ce9c3e0f6bee5a2dce9e8e9cd0d904e741dcdea78374c7fec6388873e28d",
+  "reference_directions.tsv": "12773a9af1a653e5f38adba407866b42dac031c24bfca3a2773055bc980c46db",
+  "activity_orf.tsv": "6b2fd3169cbd7801ca8f0fe6f4f69992a58a7c5c9d2129d50ec652ce8559b5be",
+  "activity_crispr.tsv": "5305d9c84c291db39cd2b5bbf4b8134f1e5d4579479e1ab30687bc2ed8a90d46"
+ },
+ "code_sha256": {
+  "routeA.py": "2bd3c8e2a5b83b4d9bec7aa1d9109059c31d66251f68b8829fb87eff634900d8",
+  "slam_common.py": "4eb25cfd9284c8e8db21fb3f0fbd0462704577cc6440f4c7d4b71885b6d1a05b"
+ },
+ "routeA_freeze_functions_sha256": "3692bde9fe941e70737c7af9a3cee3f24c766b4030700eb70bd48ac7d69aac08",
+ "note_code_hash": "routeA.py will gain the score phase after review, so its file hash will change; routeA_freeze_functions_sha256 hashes the source of the freeze-phase functions only",
+ "seed": 20261202,
+ "clip": 10.0,
+ "active_p": 0.01,
+ "n_features": 610,
+ "dropped_features": [
+  "Cells_Children_Cytoplasm_Count",
+  "Cells_Parent_CellsIncludingEdges",
+  "Nuclei_Children_Cytoplasm_Count",
+  "Nuclei_Parent_NucleiIncludingEdges"
+ ],
+ "score_calls_in_freeze": 0,
+ "stats_file": "freeze_stats.json"
+}
